@@ -1,0 +1,286 @@
+
+=======================================================
+[2026-04-10 23:48:51] 진행 상황 보고
+=======================================================
+  KAIST 가) RGB: 완료  mAP@0.5=0.092
+  KAIST 나) Thermal: 완료  mAP@0.5=0.731
+  KAIST 다) Pseudo-RGB: 대기  
+  FLIR  가) RGB: 완료  mAP@0.5=0.864
+  FLIR  나) Thermal: 진행중 26/55 epoch  mAP@0.5=0.002
+  FLIR  다) Pseudo-RGB: 대기  
+  HRFormer 학습   : 대기
+  Pseudo-RGB 변환 : 대기
+=======================================================
+
+=======================================================
+[2026-04-10 23:50:01] 진행 상황 보고
+=======================================================
+  KAIST 가) RGB: 완료  mAP@0.5=0.092
+  KAIST 나) Thermal: 완료  mAP@0.5=0.731
+  KAIST 다) Pseudo-RGB: 대기  
+  FLIR  가) RGB: 완료  mAP@0.5=0.864
+  FLIR  나) Thermal: 진행중 26/55 epoch  mAP@0.5=0.002
+  FLIR  다) Pseudo-RGB: 대기  
+  HRFormer 학습   : 대기
+  Pseudo-RGB 변환 : 대기
+=======================================================
+
+=======================================================
+[2026-04-10 23:50:44] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : WAITING  
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: RUNNING 26/55 ep  mAP@0.5=0.002
+  FLIR  C) Pseudo : WAITING  
+  HRFormer Train  : WAITING
+  Pseudo-RGB Conv : WAITING
+=======================================================
+
+=======================================================
+[2026-04-11 02:49:55] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : WAITING  
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: RUNNING 53/55 ep  mAP@0.5=0.002
+  FLIR  C) Pseudo : WAITING  
+  HRFormer Train  : WAITING
+  Pseudo-RGB Conv : WAITING
+=======================================================
+
+=======================================================
+[2026-04-11 05:49:58] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : WAITING  
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : WAITING  
+  HRFormer Train  : WAITING
+  Pseudo-RGB Conv : WAITING
+=======================================================
+
+=======================================================
+[2026-04-11 05:59:47] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : WAITING  
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : WAITING  
+  HRFormer Train  : WAITING
+  Pseudo-RGB Conv : WAITING
+=======================================================
+
+=======================================================
+[2026-04-11 08:49:56] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : WAITING  
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : WAITING  
+  HRFormer Train  : WAITING
+  Pseudo-RGB Conv : WAITING
+=======================================================
+
+=======================================================
+[2026-04-11 11:49:56] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : WAITING  
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : WAITING  
+  HRFormer Train  : WAITING
+  Pseudo-RGB Conv : WAITING
+=======================================================
+
+=======================================================
+[2026-04-11 14:49:56] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : WAITING  
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : WAITING  
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : WAITING
+=======================================================
+
+=======================================================
+[2026-04-11 17:49:56] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : WAITING  
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : WAITING  
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : WAITING
+=======================================================
+
+=======================================================
+[2026-04-11 20:49:57] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : WAITING  
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : WAITING  
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : WAITING
+=======================================================
+
+=======================================================
+[2026-04-11 23:49:55] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : RUNNING 2/55 ep  mAP@0.5=0.004
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-12 02:49:55] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : RUNNING 21/55 ep  mAP@0.5=0.669
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-12 05:49:55] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : RUNNING 42/55 ep  mAP@0.5=0.002
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-12 08:49:55] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : RUNNING 52/55 ep  mAP@0.5=0.002
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-13 14:49:57] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : DONE  mAP@0.5=0.003
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-13 17:49:58] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : DONE  mAP@0.5=0.003
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-13 20:49:57] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : DONE  mAP@0.5=0.003
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-13 23:49:58] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : DONE  mAP@0.5=0.003
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-14 02:49:58] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : DONE  mAP@0.5=0.003
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-14 05:49:58] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : DONE  mAP@0.5=0.003
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
+
+=======================================================
+[2026-04-14 08:49:58] Pipeline Status Report
+=======================================================
+  KAIST A) RGB    : DONE  mAP@0.5=0.092
+  KAIST B) Thermal: DONE  mAP@0.5=0.731
+  KAIST C) Pseudo : DONE  mAP@0.5=0.159
+  FLIR  A) RGB    : DONE  mAP@0.5=0.864
+  FLIR  B) Thermal: DONE  mAP@0.5=0.002
+  FLIR  C) Pseudo : DONE  mAP@0.5=0.003
+  HRFormer Train  : DONE
+  Pseudo-RGB Conv : DONE
+=======================================================
